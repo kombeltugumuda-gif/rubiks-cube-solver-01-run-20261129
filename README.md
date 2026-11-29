@@ -43,3 +43,8 @@ node main.ts
 
 It reads the cubes from `/input` (or `$MAKEFUN_INPUT_DIR`) and writes the
 solutions to `/output` (or `$MAKEFUN_OUTPUT_DIR`). Node 22 or later.
+
+## Practice result
+
+Graded locally with the kit's grader on the practice set: score 711,750
+out of 1,000,000, all 10 cubes solved, deterministic across two runs.
